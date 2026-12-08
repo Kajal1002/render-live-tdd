@@ -118,7 +118,7 @@ function getBrowserExecutablePath(): string | null {
     '/usr/bin/chromium',
   ];
   for (const p of candidates) {
-    if (fs.existsSync(p)) return p;
+    if (fs.existsSync(/*turbopackIgnore: true*/ p)) return p;
   }
   return null;
 }
