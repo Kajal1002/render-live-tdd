@@ -1,12 +1,12 @@
 'use client';
 
-import React, { useState, useEffect, useRef } from 'react';
+import React, { Suspense, useState, useEffect, useRef } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { sampleShipraMallReport } from '@/lib/sample-data';
 import { FullTDDReport } from '@/lib/types';
 import { compileSlideDeck, SlideRenderer, SlideItem } from '@/components/slides/SlideRenderer';
 
-export default function ExportRenderPage() {
+function ExportRenderContent() {
   const searchParams = useSearchParams();
   const exportId = searchParams.get('exportId');
   const initialSlideParam = searchParams.get('slide');
@@ -161,5 +161,13 @@ export default function ExportRenderPage() {
         />
       </div>
     </div>
+  );
+}
+
+export default function ExportRenderPage() {
+  return (
+    <Suspense fallback={null}>
+      <ExportRenderContent />
+    </Suspense>
   );
 }
