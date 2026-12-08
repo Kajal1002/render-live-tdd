@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "id": "tdd-shipra-mall-001",
+    "projectName": "Shipra Mall",
+    "propertyType": "Retail Mall & Commercial Complex",
+    "address": "Plot No. 9, Vaibhav Khand, Indirapuram",
+    "city": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "lat": 28.6369,
+    "lng": 77.3712,
+    "buildingHeightMeters": 26.33,
+    "floorConfiguration": "2 Basements + Ground + 3 Upper Floors",
+    "clientName": "Institutional Investment Fund / Lender",
+    "consultantName": "VVA Design Studio",
+    "inspectionDateRange": "18th to 20th January 2024",
+    "reportDate": "February 2024",
+    "reportVariant": "TECHNICAL DUE DILIGENCE",
+    "coverPhotoUrl": "",
+    "selectedSections": [
+      "01_brief_scope",
+      "01_connectivity",
+      "01_timeline",
+      "02_exec_summary",
+      "03_architecture",
+      "03_accessibility",
+      "04_mep_electrical",
+      "04_mep_hvac",
+      "04_mep_plumbing",
+      "04_mep_fire",
+      "04_mep_lifts",
+      "04_amc_records",
+      "05_cost_assessment",
+      "06_abbreviations"
+    ]
+  },
+  "identity": {
+    "id": "id-shipra-001",
+    "projectName": "Shipra Mall",
+    "propertyName": "Shipra Mall Commercial Complex",
+    "propertyType": "Retail & Commercial",
+    "propertySubtype": "Regional Shopping Center & Multiplex",
+    "fullAddress": "Plot No. 9, Vaibhav Khand, Indirapuram, Ghaziabad, UP 201014",
+    "plotNumber": "Plot 9",
+    "surveyKhasraNumber": "Khasra No. 412/1 & 413",
+    "locality": "Indirapuram",
+    "city": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "country": "India",
+    "pinCode": "201014",
+    "currentStatus": "Operational"
+  }
+}

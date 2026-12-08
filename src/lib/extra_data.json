@@ -1,0 +1,532 @@
+{
+  "identity": {
+    "id": "id-shipra-001",
+    "projectName": "Shipra Mall",
+    "propertyName": "Shipra Mall Commercial Complex",
+    "propertyType": "Retail & Commercial",
+    "propertySubtype": "Regional Shopping Center & Multiplex",
+    "fullAddress": "Plot No. 9, Vaibhav Khand, Indirapuram, Ghaziabad, UP 201014",
+    "plotNumber": "Plot 9",
+    "surveyKhasraNumber": "Khasra No. 412/1 & 413",
+    "locality": "Indirapuram",
+    "city": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "country": "India",
+    "pinCode": "201014",
+    "currentStatus": "Operational"
+  },
+  "property": {
+    "plotAreaSqFt": 382890,
+    "builtUpAreaSqFt": 650000,
+    "carpetAreaSqFt": 485000,
+    "leasableAreaSqFt": 420000,
+    "commonAreaSqFt": 165000,
+    "buildingBlocksCount": 1,
+    "basementCount": 2,
+    "groundFloorCount": 1,
+    "upperFloorsCount": 3,
+    "terraceCount": 1,
+    "buildingHeightMeters": 26.33,
+    "typicalFloorHeightMeters": 4.8,
+    "parkingAreaSqFt": 180000,
+    "parkingCapacityCars": 850,
+    "floorRecords": [
+      {
+        "id": "fl-b2",
+        "floorName": "Lower Basement (B2)",
+        "floorLevel": -2,
+        "approvedAreaSqFt": 90000,
+        "surveyAreaSqFt": 90000,
+        "usage": "Car Parking & Pump Room",
+        "remarks": "Matches sanction plan"
+      },
+      {
+        "id": "fl-b1",
+        "floorName": "Upper Basement (B1)",
+        "floorLevel": -1,
+        "approvedAreaSqFt": 90000,
+        "surveyAreaSqFt": 89500,
+        "usage": "Parking & Substation",
+        "remarks": "Matches sanction plan"
+      },
+      {
+        "id": "fl-gf",
+        "floorName": "Ground Floor (GF)",
+        "floorLevel": 0,
+        "approvedAreaSqFt": 120000,
+        "surveyAreaSqFt": 121200,
+        "usage": "Anchor Retail & Atrium",
+        "remarks": "Minor kiosk extensions in atrium"
+      },
+      {
+        "id": "fl-1f",
+        "floorName": "First Floor (1F)",
+        "floorLevel": 1,
+        "approvedAreaSqFt": 115000,
+        "surveyAreaSqFt": 115000,
+        "usage": "Vanilla Retail Stores",
+        "remarks": "Complies with fire corridor width"
+      },
+      {
+        "id": "fl-2f",
+        "floorName": "Second Floor (2F)",
+        "floorLevel": 2,
+        "approvedAreaSqFt": 115000,
+        "surveyAreaSqFt": 114800,
+        "usage": "Retail & Electronics",
+        "remarks": "Operational"
+      },
+      {
+        "id": "fl-3f",
+        "floorName": "Third Floor (3F)",
+        "floorLevel": 3,
+        "approvedAreaSqFt": 120000,
+        "surveyAreaSqFt": 120000,
+        "usage": "Multiplex (3 Screens) & Food Court",
+        "remarks": "Multiplex acoustic treatment in place"
+      }
+    ]
+  },
+  "usages": [
+    "Retail",
+    "Mall",
+    "Multiplex",
+    "Food Court",
+    "Restaurant"
+  ],
+  "assignment": {
+    "owner": "Shipra Estate Ltd",
+    "developer": "Shipra Group",
+    "clientName": "Institutional Investment Fund / Lender",
+    "appointedConsultant": "VVA Design Studio",
+    "assignmentReference": "VVA-TDD-2024-089",
+    "assignmentPurpose": "Pre-Acquisition Technical Due Diligence",
+    "transactionPurpose": "Asset Refinancing & Acquisition",
+    "contactPerson": "Director - Asset Management",
+    "contactEmail": "contact@vvadesignstudio.in",
+    "contactPhone": "+91 120 456 7890"
+  },
+  "inspection": {
+    "inspectionStartDate": "18-Jan-2024",
+    "inspectionEndDate": "20-Jan-2024",
+    "leadInspector": "Principal Engineer (VVA Design Studio)",
+    "teamMembers": [
+      {
+        "role": "Lead Architect",
+        "name": "Ar. Rajesh Verma"
+      },
+      {
+        "role": "Senior Structural Engineer",
+        "name": "Er. Sandeep Mathur, M.Tech"
+      },
+      {
+        "role": "Chief MEP Specialist",
+        "name": "Er. Alok Srivastava"
+      },
+      {
+        "role": "Fire & Life Safety Auditor",
+        "name": "Er. Vikram Joshi"
+      },
+      {
+        "role": "Cost Estimator",
+        "name": "R. K. Sharma"
+      }
+    ],
+    "inspectionMethods": [
+      "Visual Inspection",
+      "Measurement & Dimension Checks",
+      "Power Quality Analyzer Testing",
+      "Thermal Imaging Audit",
+      "Document Review",
+      "Facility Team Interviews",
+      "Photographic Survey"
+    ]
+  },
+  "documents": [
+    {
+      "id": "doc-1",
+      "category": "Approved Drawings",
+      "fileName": "Sanction_Plan_GDA_2004.pdf",
+      "fileSize": "14.2 MB",
+      "uploadDate": "15-Jan-2024",
+      "status": "Verified",
+      "extractedFactsCount": 28,
+      "evidenceNotes": "Sanctioned G+3 retail with 2 basements"
+    },
+    {
+      "id": "doc-2",
+      "category": "Completion Certificate",
+      "fileName": "GDA_Completion_Cert_2006.pdf",
+      "fileSize": "4.8 MB",
+      "uploadDate": "15-Jan-2024",
+      "status": "Verified",
+      "extractedFactsCount": 12,
+      "evidenceNotes": "Final occupancy issued in 2006"
+    },
+    {
+      "id": "doc-3",
+      "category": "Fire NOC",
+      "fileName": "Fire_NOC_Renewal_2023.pdf",
+      "fileSize": "2.1 MB",
+      "uploadDate": "16-Jan-2024",
+      "status": "Verified",
+      "extractedFactsCount": 8,
+      "evidenceNotes": "Valid till 14-Dec-2024"
+    },
+    {
+      "id": "doc-4",
+      "category": "Electrical Safety NOC",
+      "fileName": "CEIG_Approval_Substation_2023.pdf",
+      "fileSize": "1.9 MB",
+      "uploadDate": "16-Jan-2024",
+      "status": "Verified",
+      "extractedFactsCount": 6,
+      "evidenceNotes": "Approved for 6000 kVA"
+    },
+    {
+      "id": "doc-5",
+      "category": "Lift Certificates",
+      "fileName": "Lift_Inspector_Certificate_2023.pdf",
+      "fileSize": "3.4 MB",
+      "uploadDate": "16-Jan-2024",
+      "status": "Verified",
+      "extractedFactsCount": 14,
+      "evidenceNotes": "All 8 passenger lifts certified"
+    },
+    {
+      "id": "doc-6",
+      "category": "AMC Contracts",
+      "fileName": "Master_AMC_Register_2023_24.xlsx",
+      "fileSize": "1.2 MB",
+      "uploadDate": "17-Jan-2024",
+      "status": "Verified",
+      "extractedFactsCount": 18,
+      "evidenceNotes": "Chillers (Daikin), DGs (Cummins), Lifts (OTIS)"
+    }
+  ],
+  "location": {
+    "lat": 28.6369,
+    "lng": 77.3712,
+    "formattedAddress": "Plot No. 9, Vaibhav Khand, Indirapuram, Ghaziabad, UP 201014",
+    "isConfirmed": true,
+    "geocodedSource": "OpenStreetMap Nominatim Verified",
+    "retrievalTimestamp": "2024-01-18 10:30 IST",
+    "transitPoints": [
+      {
+        "id": "cp-1",
+        "type": "road",
+        "name": "Delhi-Meerut Expressway (NH-9)",
+        "distanceKm": "0.5 KM",
+        "travelTime": "2 Mins",
+        "color": "#E53935",
+        "verifiedSource": "Google / OSM Routing"
+      },
+      {
+        "id": "cp-2",
+        "type": "metro",
+        "name": "Vaishali Metro Station (Blue Line)",
+        "distanceKm": "3.2 KM",
+        "travelTime": "8 Mins",
+        "color": "#1E88E5",
+        "verifiedSource": "Delhi Metro Rail Corp"
+      },
+      {
+        "id": "cp-3",
+        "type": "metro",
+        "name": "Noida Electronic City Metro",
+        "distanceKm": "2.8 KM",
+        "travelTime": "7 Mins",
+        "color": "#43A047",
+        "verifiedSource": "Delhi Metro Rail Corp"
+      },
+      {
+        "id": "cp-4",
+        "type": "railway",
+        "name": "Anand Vihar Railway Terminal",
+        "distanceKm": "6.5 KM",
+        "travelTime": "15 Mins",
+        "color": "#FB8C00",
+        "verifiedSource": "Indian Railways"
+      }
+    ]
+  },
+  "systems": {
+    "electrical": true,
+    "dg": true,
+    "transformers": true,
+    "htPanels": true,
+    "ltPanels": true,
+    "apfc": true,
+    "hvac": true,
+    "chillers": true,
+    "ahus": true,
+    "coolingTowers": true,
+    "plumbing": true,
+    "wtp": true,
+    "ro": true,
+    "stp": true,
+    "fireFighting": true,
+    "fireAlarm": true,
+    "elevators": true,
+    "escalators": true,
+    "bms": true,
+    "cctv": true,
+    "intercom": true,
+    "paSystem": true,
+    "solar": true,
+    "lightningProtection": true,
+    "gasBank": false
+  },
+  "equipment": [
+    {
+      "id": "eq-1",
+      "category": "Electrical",
+      "name": "Step-Down Power Transformer #1",
+      "tag": "TR-01",
+      "location": "Substation Yard (Ground)",
+      "make": "Voltamp Transformers",
+      "model": "ONAN-2000",
+      "serialNumber": "VT/2004/7811",
+      "yearOfInstallation": 2004,
+      "capacity": "2000 kVA, 11kV/433V",
+      "quantity": 1,
+      "operationalStatus": "Operational",
+      "condition": "Fair",
+      "warranty": false,
+      "statutoryApproval": true,
+      "approvalValidUntil": "31-Dec-2025",
+      "maintenanceRecord": true,
+      "lastMaintenanceDate": "10-Nov-2023",
+      "amcContract": true,
+      "amcExpiry": "31-Mar-2024",
+      "testingDone": true,
+      "testDate": "10-Nov-2023",
+      "testResult": "BDV: 48 kV, IR: 850 Megaohms",
+      "remainingUsefulLifeYears": 6,
+      "photoUrl": "/sample-media/site-photo-1.jpg",
+      "remarks": "Minor oil seepage observed near conservator tank valve gasket"
+    },
+    {
+      "id": "eq-2",
+      "category": "HVAC",
+      "name": "Water-Cooled Centrifugal Chiller #1",
+      "tag": "CH-01",
+      "location": "Basement Chillers Plant",
+      "make": "Daikin / McQuay",
+      "model": "WSC-087",
+      "serialNumber": "DK-2005-4412",
+      "yearOfInstallation": 2005,
+      "capacity": "450 TR (R-134a)",
+      "quantity": 1,
+      "operationalStatus": "Operational",
+      "condition": "Fair",
+      "warranty": false,
+      "statutoryApproval": "NA",
+      "maintenanceRecord": true,
+      "lastMaintenanceDate": "15-Dec-2023",
+      "amcContract": true,
+      "amcExpiry": "30-Jun-2024",
+      "testingDone": true,
+      "testDate": "19-Jan-2024",
+      "testResult": "Delta T: 9.8 deg F, kW/TR: 0.68",
+      "remainingUsefulLifeYears": 4,
+      "remarks": "Condenser tubes descaling recommended"
+    },
+    {
+      "id": "eq-3",
+      "category": "Vertical Transportation",
+      "name": "Passenger Elevators (L1 to L8)",
+      "tag": "LIFT-01-08",
+      "location": "Central Atrium & Cores",
+      "make": "OTIS Elevator Co",
+      "model": "Gen2 Premier",
+      "serialNumber": "OTIS-IND-2005-01/08",
+      "yearOfInstallation": 2005,
+      "capacity": "13 Persons / 884 Kg",
+      "quantity": 8,
+      "operationalStatus": "Operational",
+      "condition": "Good",
+      "warranty": false,
+      "statutoryApproval": true,
+      "approvalValidUntil": "30-Sep-2024",
+      "maintenanceRecord": true,
+      "lastMaintenanceDate": "08-Jan-2024",
+      "amcContract": true,
+      "amcExpiry": "31-Dec-2024",
+      "testingDone": true,
+      "testDate": "08-Jan-2024",
+      "testResult": "ARD functional, Intercom working",
+      "remainingUsefulLifeYears": 7,
+      "remarks": "All 8 lifts certified by State Lift Inspector"
+    }
+  ],
+  "observations": [
+    {
+      "id": "obs-01",
+      "slNo": 1,
+      "discipline": "Architecture",
+      "subSystem": "External Glazing / Skylight",
+      "location": "Central Atrium Roof Skylight",
+      "floor": "Terrace Level",
+      "roomArea": "Central Mall Atrium",
+      "inspectionDate": "18-Jan-2024",
+      "observationText": "Degraded silicone sealant and perished EPDM rubber gaskets observed across the 400 sq.m central atrium skylight framing.",
+      "condition": "Poor",
+      "risk": "High",
+      "riskType": "Structural",
+      "complianceImpact": "Water ingress risks damage to false ceiling and electrical conduits below.",
+      "recommendation": "Strip existing degraded silicone sealant and apply high-performance structural weatherproofing silicone.",
+      "priority": "Immediate (Life Safety & Statutory)",
+      "estimatedCostINR": 650000,
+      "costType": "CAPEX",
+      "timeframe": "Immediate",
+      "photos": [
+        "/sample-media/site-photo-1.jpg",
+        "/sample-media/site-photo-2.jpg"
+      ],
+      "beforePhoto": "/sample-media/site-photo-1.jpg",
+      "afterPhoto": "/sample-media/site-photo-2.jpg",
+      "evidenceDocRef": "Site Inspection Log Sheet ARCH-01",
+      "inspector": "Er. Sandeep Mathur",
+      "confidence": "High"
+    },
+    {
+      "id": "obs-02",
+      "slNo": 2,
+      "discipline": "Fire & Life Safety",
+      "subSystem": "Emergency Exit Staircases",
+      "location": "North-East Exit Staircase Core 2",
+      "floor": "Basement to Terrace",
+      "roomArea": "Staircase Core 2",
+      "inspectionDate": "19-Jan-2024",
+      "observationText": "Staircase pressurization fan pressure switch uncalibrated; exit signage battery backup failed during mains isolation simulation.",
+      "condition": "Poor",
+      "risk": "High",
+      "riskType": "Fire",
+      "complianceImpact": "Non-compliance with NBC 2016 Part 4 Fire and Life Safety clause 4.4.",
+      "recommendation": "Replace defective standalone emergency light batteries with centralized monitored 3-hour backup LED fittings.",
+      "priority": "Immediate (Life Safety & Statutory)",
+      "estimatedCostINR": 350000,
+      "costType": "CAPEX",
+      "timeframe": "Immediate",
+      "photos": [
+        "/sample-media/site-photo-2.jpg"
+      ],
+      "evidenceDocRef": "Fire Audit Checklist Item 4.2",
+      "inspector": "Er. Vikram Joshi",
+      "confidence": "High"
+    },
+    {
+      "id": "obs-03",
+      "slNo": 3,
+      "discipline": "Electrical",
+      "subSystem": "APFC Capacitor Banks",
+      "location": "Main Substation LT Panel Room",
+      "floor": "Upper Basement",
+      "roomArea": "Substation",
+      "inspectionDate": "19-Jan-2024",
+      "observationText": "Harmonic distortion caused 3 stages (150 kVAR) of APFC capacitor steps to de-rate; power factor drops to 0.91 during peak chiller loads.",
+      "condition": "Poor",
+      "risk": "Medium",
+      "riskType": "Electrical",
+      "complianceImpact": "Incurs low power factor penalty from UPCL electricity board.",
+      "recommendation": "Replace degraded capacitor banks with 7% detuned harmonic suppression reactor APFC units to maintain PF > 0.98.",
+      "priority": "Short Term (0 - 6 Months)",
+      "estimatedCostINR": 580000,
+      "costType": "CAPEX",
+      "timeframe": "Short Term",
+      "photos": [
+        "/sample-media/site-photo-1.jpg"
+      ],
+      "evidenceDocRef": "Fluke 435-II Power Analyzer Log Report",
+      "inspector": "Er. Alok Srivastava",
+      "confidence": "High"
+    }
+  ],
+  "abbreviations": [
+    {
+      "abbr": "FAR",
+      "full": "Floor Area Ratio",
+      "category": "Civil",
+      "isAutoExtracted": true
+    },
+    {
+      "abbr": "FSI",
+      "full": "Floor Space Index",
+      "category": "Civil",
+      "isAutoExtracted": true
+    },
+    {
+      "abbr": "DBR",
+      "full": "Design Brief Report",
+      "category": "General",
+      "isAutoExtracted": true
+    },
+    {
+      "abbr": "BUA",
+      "full": "Built Up Area",
+      "category": "Civil",
+      "isAutoExtracted": true
+    },
+    {
+      "abbr": "AMC",
+      "full": "Annual Maintenance Contract",
+      "category": "Statutory",
+      "isAutoExtracted": true
+    },
+    {
+      "abbr": "AHU",
+      "full": "Air Handling Unit",
+      "category": "MEP",
+      "isAutoExtracted": true
+    },
+    {
+      "abbr": "TR",
+      "full": "Tons of Refrigeration",
+      "category": "MEP",
+      "isAutoExtracted": true
+    },
+    {
+      "abbr": "NBC",
+      "full": "National Building Code (2016)",
+      "category": "Statutory",
+      "isAutoExtracted": true
+    },
+    {
+      "abbr": "VFD",
+      "full": "Variable Frequency Drive",
+      "category": "Electrical",
+      "isAutoExtracted": true
+    },
+    {
+      "abbr": "DG",
+      "full": "Diesel Generator Sets",
+      "category": "Electrical",
+      "isAutoExtracted": true
+    },
+    {
+      "abbr": "WTP",
+      "full": "Water Treatment Plant",
+      "category": "MEP",
+      "isAutoExtracted": true
+    },
+    {
+      "abbr": "STP",
+      "full": "Sewage Treatment Plant",
+      "category": "MEP",
+      "isAutoExtracted": true
+    },
+    {
+      "abbr": "NOC",
+      "full": "No Objection Certificate",
+      "category": "Statutory",
+      "isAutoExtracted": true
+    },
+    {
+      "abbr": "ARD",
+      "full": "Automatic Rescue Device (Lifts)",
+      "category": "MEP",
+      "isAutoExtracted": true
+    }
+  ]
+}
